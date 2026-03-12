@@ -1,0 +1,29 @@
+{
+  "name": "wild-bill-pickles",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "node server.js",
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "postbuild": "node scripts/generate-static-pages.js",
+    "vercel-build": "npm run build && npm run postbuild",
+    "preview": "vite preview",
+    "optimize-images": "node scripts/optimize-images.js",
+    "generate-favicon": "node scripts/generate-favicon.js"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "posthog-js": "^1.299.0",
+    "resend": "^3.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.0",
+    "sharp": "^0.34.5",
+    "to-ico": "^1.1.1"
+  }
+}
